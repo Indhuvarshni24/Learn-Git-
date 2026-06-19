@@ -1,4 +1,4 @@
 # Git Course
 This is complete git course
 
-# This is change from feature branch
+# This is the changes from Feature branch
